@@ -28,7 +28,7 @@ export function AboutPage() {
             duration: 0.5
           }} className="w-full md:w-1/3">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-xl">
-                <img src="static/harish_dp.jpg" alt="Profile" className="w-full h-full object-cover" />
+                <img src="/images/harish_dp.jpg" alt="Profile" className="w-full h-full object-cover" />
               </div>
             </motion.div>
 

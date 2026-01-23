@@ -93,7 +93,7 @@ export function Hero() {
           <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-[500px] lg:h-[500px] mx-auto">
             <div className="absolute inset-0 bg-gradient-to-tr from-teal-500 to-blue-500 rounded-full opacity-20 blur-2xl animate-pulse" />
             <div className="relative w-full h-full rounded-2xl overflow-hidden border-2 border-slate-200 dark:border-slate-800 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
-              <img src="/static/harish_dp.jpg" alt="Profile" className="w-full h-full object-cover" />
+              <img src="/images/harish_dp.jpg" alt="Profile" className="w-full h-full object-cover" />
             </div>
 
             {/* Floating Cards */}
