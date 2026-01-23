@@ -1,4 +1,5 @@
 import React from 'react';
+import profile from "../components/assets/profile.jpg";
 import { Download, GraduationCap, Heart, Target } from 'lucide-react';
 import { PageLayout } from '../components/layout/PageLayout';
 import { Button } from '../components/ui/Button';
@@ -28,7 +29,7 @@ export function AboutPage() {
             duration: 0.5
           }} className="w-full md:w-1/3">
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-xl">
-                <img src="/images/harish_dp.jpg" alt="Profile" className="w-full h-full object-cover" />
+                <img src={profile} alt="Profile" className="w-full h-full object-cover" />
               </div>
             </motion.div>
 
