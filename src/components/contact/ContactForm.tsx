@@ -14,7 +14,7 @@ export function ContactForm() {
     e.preventDefault();
     setStatus('submitting');
     try {
-      const res = await fetch("http://localhost:5000/api/contact", {
+      const res = await fetch("https://portfolio-backend-3sze.onrender.com/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
