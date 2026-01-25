@@ -14,16 +14,18 @@ export function ContactForm() {
     e.preventDefault();
     setStatus('submitting');
     try {
-      const res = await fetch("https://portfolio-backend-3sze.onrender.com/api/contact", {
-        method: "POST",
+      const res = await fetch('/.netlify/functions/contact', {
+        method: 'POST',
         headers: {
-          "Content-Type": "application/json",
+          'Content-Type': 'application/json',
         },
         body: JSON.stringify(formState),
       });
 
-      if (!res.ok) {
-        throw new Error("Request failed");
+      const data = await res.json();
+
+      if (!res.ok || !data.success) {
+        throw new Error('Request failed');
       }
 
       setStatus("success");
