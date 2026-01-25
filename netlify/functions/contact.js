@@ -2,7 +2,7 @@ export const handler = async (event) => {
   if (event.httpMethod !== "POST") {
     return {
       statusCode: 405,
-      body: JSON.stringify({ error: "Method Not Allowed" }),
+      body: JSON.stringify({ success: false }),
     };
   }
 
@@ -12,22 +12,22 @@ export const handler = async (event) => {
     if (!name || !email || !message) {
       return {
         statusCode: 400,
-        body: JSON.stringify({ error: "Missing fields" }),
+        body: JSON.stringify({ success: false }),
       };
     }
 
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: {
-        "Authorization": `Bearer ${process.env.RESEND_API_KEY}`,
+        Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: "Portfolio <onboarding@resend.dev>",
-        to: ["yourgmail@gmail.com"],
+        from: "onboarding@resend.dev",   // ✅ MUST BE THIS
+        to: ["yourgmail@gmail.com"],     // 🔁 change to your email
         subject: subject || "New Portfolio Message",
         html: `
-          <h3>New Contact Message</h3>
+          <h3>New Contact</h3>
           <p><b>Name:</b> ${name}</p>
           <p><b>Email:</b> ${email}</p>
           <p><b>Message:</b></p>
@@ -36,9 +36,11 @@ export const handler = async (event) => {
       }),
     });
 
+    const result = await response.text();
+
     if (!response.ok) {
-      const err = await response.text();
-      throw new Error(err);
+      console.error("Resend API Error:", result);
+      throw new Error(result);
     }
 
     return {
@@ -47,10 +49,10 @@ export const handler = async (event) => {
     };
 
   } catch (error) {
-    console.error("Resend Error:", error);
+    console.error("Function Error:", error);
     return {
       statusCode: 500,
-      body: JSON.stringify({ error: "Email failed" }),
+      body: JSON.stringify({ success: false }),
     };
   }
 };
