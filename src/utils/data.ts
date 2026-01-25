@@ -121,6 +121,7 @@ export const projects = [{
   tags: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript', 'SQLite', 'Git & GitHub'],
   category: 'Web Development',
   githubUrl: 'https://github.com/harishsubburaj/Gallarity.git',
+  liveUrl: '#',
   featured: true
 }, {
   id: 2,

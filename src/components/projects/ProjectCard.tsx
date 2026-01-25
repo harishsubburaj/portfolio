@@ -59,12 +59,6 @@ export function ProjectCard({
         </div>
 
         <div className="flex items-center gap-3 mt-auto">
-          <a href={liveUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
-            <Button size="sm" className="w-full">
-              <ExternalLink size={16} className="mr-2" />
-              Live Demo
-            </Button>
-          </a>
           <a href={githubUrl} target="_blank" rel="noopener noreferrer" className="flex-1">
             <Button variant="outline" size="sm" className="w-full">
               <Github size={16} className="mr-2" />
