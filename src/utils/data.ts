@@ -116,12 +116,11 @@ export const experience = [{
 export const projects = [{
   id: 1,
   title: 'Gallarity - Wallpaper Application',
-  description: 'A SaaS platform that uses GPT-4 to generate SEO-optimized blog posts and social media content. Features include tone customization, multi-language support, and plagiarism checking.',
-  image: 'https://images.unsplash.com/photo-1664575602276-acd073f104c1?q=80&w=2070&auto=format&fit=crop',
-  tags: ['Next.js', 'OpenAI API', 'Stripe', 'Tailwind'],
-  category: 'AI / ML',
-  githubUrl: '#',
-  liveUrl: '#',
+  description: 'Gallarity is a Django-based web application designed to create, manage, and display image galleries in a clean and structured way. ',
+  image: '/Gallarity.png',
+  tags: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript', 'SQLite', 'Git & GitHub'],
+  category: 'Web Development',
+  githubUrl: 'https://github.com/harishsubburaj/Gallarity.git',
   featured: true
 }, {
   id: 2,
@@ -133,37 +132,8 @@ export const projects = [{
   githubUrl: '#',
   liveUrl: '#',
   featured: true
-}, {
-  id: 3,
-  title: 'Smart Home Controller',
-  description: 'IoT interface for managing smart home devices. Supports scheduling, energy monitoring, and remote control via secure WebSocket connection.',
-  image: 'https://images.unsplash.com/photo-1558002038-1091a1661116?q=80&w=2071&auto=format&fit=crop',
-  tags: ['Vue.js', 'Firebase', 'IoT', 'PWA'],
-  category: 'Web',
-  githubUrl: '#',
-  liveUrl: '#',
-  featured: false
-}, {
-  id: 4,
-  title: 'Predictive Maintenance Model',
-  description: 'Machine learning model to predict equipment failure in manufacturing plants. Reduced downtime by 15% in pilot testing.',
-  image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2070&auto=format&fit=crop',
-  tags: ['Python', 'TensorFlow', 'FastAPI', 'Docker'],
-  category: 'AI / ML',
-  githubUrl: '#',
-  liveUrl: '#',
-  featured: false
-}, {
-  id: 5,
-  title: 'Academic Research Portal',
-  description: 'Platform for university researchers to collaborate and share findings. Features secure document sharing and real-time discussion boards.',
-  image: 'https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=2070&auto=format&fit=crop',
-  tags: ['Django', 'React', 'PostgreSQL', 'Redis'],
-  category: 'Academic Projects',
-  githubUrl: '#',
-  liveUrl: '#',
-  featured: false
 }];
+
 export const certifications = [{
   id: 1,
   title: 'AWS Certified Solutions Architect',
