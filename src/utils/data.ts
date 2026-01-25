@@ -115,7 +115,7 @@ export const experience = [{
 },];
 export const projects = [{
   id: 1,
-  title: 'AI Content Generator',
+  title: 'Gallarity - Wallpaper Application',
   description: 'A SaaS platform that uses GPT-4 to generate SEO-optimized blog posts and social media content. Features include tone customization, multi-language support, and plagiarism checking.',
   image: 'https://images.unsplash.com/photo-1664575602276-acd073f104c1?q=80&w=2070&auto=format&fit=crop',
   tags: ['Next.js', 'OpenAI API', 'Stripe', 'Tailwind'],
