@@ -116,22 +116,20 @@ export const experience = [{
 export const projects = [{
   id: 1,
   title: 'Gallarity - Wallpaper Application',
-  description: 'Gallarity is a Django-based web application designed to create, manage, and display image galleries in a clean and structured way. ',
+  description: 'Gallarity is a Django-based web application designed to create, manage, and display image galleries in a clean and structured way. The project follows Django’s MVT architecture and is suitable for learning, academic projects, and small production use cases.',
   image: '/Gallarity.png',
   tags: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript', 'SQLite', 'Git & GitHub'],
   category: 'Web Development',
-  githubUrl: 'https://github.com/harishsubburaj/Gallarity.git',
-  liveUrl: '#',
+  githubUrl: 'https://github.com/harishsubburaj/Gallarity',
   featured: true
 }, {
   id: 2,
-  title: 'E-commerce Analytics Dashboard',
-  description: 'Real-time analytics dashboard for e-commerce store owners. Visualizes sales data, customer behavior, and inventory levels with interactive charts.',
-  image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop',
-  tags: ['React', 'D3.js', 'Node.js', 'PostgreSQL'],
+  title: 'Agricultural Commodity Prices Forecasting using ARIMA & SARIMA',
+  description: 'Agricultural commodity prices are influenced by seasonality, demand, and market dynamics. Forecasting these prices helps farmers, traders, and policymakers make informed decisions. This project integrates ARIMA and SARIMA forecasting models into a Django web application for interactive analysis.',
+  image: '/Agricultural.png',
+  tags: ['Python', 'Django', 'Pandas', 'NumPy', 'Matplotlib', 'Statsmodels', 'Seaborn', 'ARIMA', 'SARIMA', 'SQLite', 'Git & GitHub'],
   category: 'Data Analytics',
-  githubUrl: '#',
-  liveUrl: '#',
+  githubUrl: 'https://github.com/harishsubburaj/agricultural-commodity-prices-forecasting-using-ARIMA-SARIMA',
   featured: true
 }];
 
