@@ -24,9 +24,6 @@ I’m **Harish Raj**, a passionate developer interested in:
 - Scalable Web Applications  
 
 ![Project Preview](src\components\assets\homepage.png)
-![Project Preview](src\components\assets\skillpage.png)
-![Project Preview](src\components\assets\projectpage.png)
-![Project Preview](src\components\assets\contactpage.png)
 
 Feel free to explore the portfolio and reach out via the contact form.
 
