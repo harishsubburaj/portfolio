@@ -25,14 +25,9 @@ export function CertificationsPage() {
           color: 'text-blue-500'
         }, {
           icon: Trophy,
-          label: 'Hackathons Won',
-          value: '3',
+          label: 'Mini Project Expo Won',
+          value: '1',
           color: 'text-yellow-500'
-        }, {
-          icon: Star,
-          label: 'Open Source Contribs',
-          value: '150+',
-          color: 'text-purple-500'
         }].map((item, i) => <motion.div key={i} initial={{
           opacity: 0,
           y: 20
