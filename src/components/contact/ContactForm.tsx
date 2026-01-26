@@ -14,7 +14,7 @@ export function ContactForm() {
     e.preventDefault();
     setStatus('submitting');
     try {
-      const res = await fetch("/.netlify/functions/contact", {
+      const res = await fetch("/api/sendMail", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formState),
