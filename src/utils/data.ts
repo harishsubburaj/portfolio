@@ -131,7 +131,16 @@ export const projects = [{
   category: 'Data Analytics',
   githubUrl: 'https://github.com/harishsubburaj/agricultural-commodity-prices-forecasting-using-ARIMA-SARIMA',
   featured: true
-}];
+}, {
+  id: 3,
+  title: 'E-Commerce Frontend',
+  description: 'E-commerce frontend development involves creating responsive and user-friendly interfaces for online shopping platforms. This project focuses on building a modern, interactive frontend using React and Tailwind CSS, integrating with backend services for product listings, cart functionality, and user authentication.',
+  image: '/Tech-Store.png',
+  tags: ['React', 'Tailwind CSS', 'JavaScript', 'Git & GitHub'],
+  category: 'Web Development',
+  githubUrl: 'https://github.com/harishsubburaj/Tech-Store',
+  featured: true
+}, ];
 
 export const certifications = [{
   id: 1,
