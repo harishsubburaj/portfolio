@@ -23,7 +23,7 @@ I’m **Harish Raj**, a passionate developer interested in:
 - Data Analysis & Forecasting  
 - Scalable Web Applications  
 
-![Project Preview](src\components\assets\homepage.png)
+![Project Preview](images\homepage.png)
 
 Feel free to explore the portfolio and reach out via the contact form.
 
