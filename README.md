@@ -4,7 +4,7 @@ A modern, responsive **personal portfolio website** showcasing my skills, projec
 Built with a clean UI, smooth animations, and a fully working contact form powered by **Netlify Functions + Resend**.
 
 🌐 **Live Demo:**  
-👉 https://harishraj-portfolio.netlify.app/
+👉 https://harishraj-portfolio.vercel.app/
 
 ## ✨ Features
 

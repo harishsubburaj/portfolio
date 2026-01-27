@@ -20,14 +20,19 @@ export function CertificationsPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
           {[{
           icon: Award,
-          label: 'Certifications',
-          value: '8+',
+          label: 'Professional Certifications',
+          value: '15+',
           color: 'text-blue-500'
         }, {
           icon: Trophy,
           label: 'Mini Project Expo Won',
           value: '1',
           color: 'text-yellow-500'
+        }, {
+          icon: Star,
+          label: 'Tech Meetup Contribs',
+          value: '15+',
+          color: 'text-purple-500'
         }].map((item, i) => <motion.div key={i} initial={{
           opacity: 0,
           y: 20

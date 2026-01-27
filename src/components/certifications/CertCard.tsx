@@ -7,6 +7,7 @@ interface CertProps {
   issuer: string;
   date: string;
   image: string;
+  link: string;
   index: number;
 }
 export function CertCard({
@@ -14,6 +15,7 @@ export function CertCard({
   issuer,
   date,
   image,
+  link,
   index
 }: CertProps) {
   return <motion.div initial={{
@@ -45,14 +47,20 @@ export function CertCard({
         <div className="flex items-center justify-between text-sm text-slate-500 dark:text-slate-400 mb-6">
           <span>{issuer}</span>
           <div className="flex items-center gap-1">
-            <Calendar size={14} />
+            <Calendar size={15} />
             <span>{date}</span>
           </div>
         </div>
-
-        <Button variant="outline" size="sm" className="w-full">
-          View Certificate <ExternalLink size={14} className="ml-2" />
-        </Button>
+        <a
+          href={link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-full"
+        >
+          <Button variant="outline" size="sm" className="w-full">
+            View Certificate <ExternalLink size={14} className="ml-2" />
+          </Button>
+        </a>
       </div>
     </motion.div>;
 }
