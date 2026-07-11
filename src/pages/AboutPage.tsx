@@ -46,13 +46,12 @@ export function AboutPage() {
               <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
                 Professional Summary
               </h2>
-              <p className="text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
-                I'm a final-year B.Tech student in Computer Science and Business Systems at Er. Perumal Manimekalai College of Engineering, affiliated under Anna University, with strong interest and hands-on experience in back-end and full-stack development, primarily using Python (Django) and Java (Spring Boot). I focus on building scalable web applications, RESTful APIs, and efficient database-driven systems, working with databases such as MySQL, SQLite, and Oracle SQL, and I have a solid understanding of server-side architecture and application logic.
+              <p className="text-slate-600 dark:text-slate-300 mb-6 leading-1 text-justify">
+                I'm B.Tech graduate in Computer Science and Business Systems at Er. Perumal Manimekalai College of Engineering, affiliated with Anna University, with a strong passion for Cloud Computing And DevOps Engineer.
               </p>
-              <p className="text-slate-600 dark:text-slate-300 mb-8 leading-relaxed">
-                I enjoy working in fast-paced, learning-driven environments and am actively exploring AI automation, workflow integrations, and system-level problem solving. I'm a quick learner with a strong execution mindset, comfortable taking ownership of tasks, and eager to contribute to real-world projects where technology creates measurable impact.
+              <p className="text-slate-600 dark:text-slate-300 mb-8 leading-1 text-justify">
+                AWS Cloud & DevOps Engineer with hands-on experience in designing, deploying, and managing secure, scalable, and highly available cloud infrastructure on Amazon Web Services (AWS). Proficient in core AWS services including EC2, VPC, IAM, S3, CloudFront, Auto Scaling, Application Load Balancer, RDS, Lambda, API Gateway, ECS, Systems Manager, CloudWatch, CloudTrail, AWS Config, SNS, and ECR. Experienced in Infrastructure as Code (IaC) using AWS CloudFormation and Terraform, containerization with Docker, and CI/CD automation. Additionally, skilled in full-stack web development using Python, Django, HTML, CSS, JavaScript, Bootstrap, and MySQL, with a passion for building reliable and production-ready cloud solutions.
               </p>
-
               <div className="flex gap-4">
                 <a href="/resume/Harish_Raj_Resume.pdf" download>
                   <Button>

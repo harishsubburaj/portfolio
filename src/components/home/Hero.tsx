@@ -5,19 +5,6 @@ import { ArrowRight, Download, Github, Linkedin, Mail, Code, Award } from 'lucid
 import { Button } from '../ui/Button';
 import { Link } from 'react-router-dom';
 export function Hero() {
-  const [text, setText] = useState('');
-  const fullText = 'Full Stack Developer';
-  useEffect(() => {
-    let index = 0;
-    const interval = setInterval(() => {
-      setText(fullText.substring(0, index));
-      index++;
-      if (index > fullText.length) {
-        clearInterval(interval);
-      }
-    }, 50);
-    return () => clearInterval(interval);
-  }, []);
   return <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20">
       {/* Background Elements */}
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-teal-100/20 via-slate-50 to-slate-50 dark:from-teal-900/20 dark:via-slate-900 dark:to-slate-900" />
@@ -41,16 +28,10 @@ export function Hero() {
             </span>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-slate-900 dark:text-white mb-6">
               Hi, I'm{' Harish Raj '}
-              <br />
-              <span className="text-2xl md:text-4xl lg:text-5xl text-slate-600 dark:text-slate-400 font-medium h-16 block mt-2">
-                {text}
-                <span className="animate-pulse"></span>
-              </span>
             </h1>
-            <p className="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Full Stack Web Developer passionate about building efficient, user-friendly, and scalable web applications. Experienced in Django, REST APIs, SpringBoot, and AI-based forecasting systems, with a strong focus on real-world problem solving.
+            <p className="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed" style={{ textAlign: "justify" }}>
+              AWS Cloud & DevOps Engineer with hands-on experience in designing and deploying secure, scalable, and highly available cloud solutions on AWS. Skilled in AWS services, Docker, Terraform, CloudFormation, CI/CD, and cloud automation. Proficient in Python, Django, and MySQL, with experience building full-stack web applications. Passionate about cloud technologies, DevOps practices, and delivering reliable, production-ready solutions.
             </p>
-
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
               <Link to="/projects">
                 <Button size="lg" className="w-full sm:w-auto group">

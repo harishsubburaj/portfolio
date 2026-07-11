@@ -2,113 +2,143 @@ import { image } from 'framer-motion/client';
 import { link } from 'fs';
 import { Code, Database, Globe, Server, Terminal, Cpu, Award, Briefcase, GraduationCap } from 'lucide-react';
 import { title } from 'process';
-export const skills = [{
-  category: 'Languages',
-  icon: Terminal,
-  items: [{
-    name: 'Python',
-    level: 85
-  }, {
-    name: 'Java',
-    level: 85
-  }, {
-    name: 'JavaScript/TypeScript',
-    level: 80
-  }, {
-    name: 'HTML5/CSS3',
-    level: 95
-  }]
-}, {
-  category: 'Frontend',
-  icon: Globe,
-  items: [{
-    name: 'HTML/CSS',
-    level: 90
-  }, {
-    name: 'React.js',
-    level: 80
-  }, {
-    name: 'Tailwind CSS',
-    level: 85
-  }, {
-    name: 'BootStrap CSS',
-    level: 85
-  }]
-}, {
-  category: 'Backend & AI',
-  icon: Server,
-  items: [{
-    name: 'Django',
-    level: 90
-  }, {
-    name: 'Spring Boot/ Spring MVC',
-    level: 85
-  }, {
-    name: 'JWT Authentication',
-    level: 70
-  }, {
-    name: 'REST API',
-    level: 85
-  }]
-}, {
-  category: 'Databases',
-  icon: Database,
-  items: [{
-    name: 'MySQL',
-    level: 85
-  }, {
-    name: 'SQLite',
-    level: 80
-  }, {
-    name: 'Oracle SQL',
-    level: 75
-  }, {
-    name: 'PostgreSQL',
-    level: 50
-  }]
-}, {
-  category: 'Machine Learning & AI',
-  icon: Award,
-  items: [{
-    name: 'Open API/ GPT-5 Integration',
-    level: 70
-  }, {
-    name: 'Pandas/Numpy',
-    level: 90
-  }, {
-    name: 'TensorFlow/PyTorch',
-    level: 65
-  }, {
-    name: 'Scikit-learn/Matplotlib',
-    level: 80
-  }]
-}, {
-  category: 'DevOps & Tools',
-  icon: Cpu,
-  items: [{
-    name: 'Git/GitHub',
-    level: 92
-  }, {
-    name: 'Docker',
-    level: 65
-  }, {
-    name: 'AWS',
-    level: 50
-  }, {
-    name: 'CI/CD',
-    level: 48
-  }]
-}];
+import {
+  Server,
+  Network,
+  HardDrive,
+  Database,
+  Shield,
+  GitBranch,
+  Workflow,
+  Monitor,
+  Code2,
+  Wrench,
+} from "lucide-react";
+
+export const skills = [
+  {
+    category: "Compute",
+    icon: Server,
+    items: [
+      { name: "Amazon EC2" },
+      { name: "Auto Scaling Groups" },
+      { name: "Launch Templates" },
+      { name: "Elastic Load Balancer (ALB)" },
+      { name: "Amazon ECS" },
+      { name: "AWS Lambda" },
+    ],
+  },
+
+  {
+    category: "Networking",
+    icon: Network,
+    items: [
+      { name: "Amazon VPC" },
+      { name: "Public & Private Subnets" },
+      { name: "Internet Gateway" },
+      { name: "NAT Gateway" },
+      { name: "Route Tables" },
+      { name: "Security Groups" },
+      { name: "Network ACL" },
+      { name: "Transit Gateway (Basic)" },
+      { name: "Elastic IP" },
+    ],
+  },
+
+  {
+    category: "Storage",
+    icon: HardDrive,
+    items: [
+      { name: "Amazon S3" },
+      { name: "S3 Versioning" },
+      { name: "Lifecycle Policies" },
+      { name: "Static Website Hosting" },
+      { name: "Amazon CloudFront" },
+    ],
+  },
+
+  {
+    category: "Database",
+    icon: Database,
+    items: [
+      { name: "Amazon RDS" },
+      { name: "MySQL" },
+      { name: "SQL Server (Basic)" },
+    ],
+  },
+
+  {
+    category: "Security & Monitoring",
+    icon: Shield,
+    items: [
+      { name: "IAM" },
+      { name: "IAM Roles" },
+      { name: "IAM Policies" },
+      { name: "AWS Config" },
+      { name: "AWS CloudTrail" },
+      { name: "Amazon CloudWatch" },
+      { name: "AWS Systems Manager" },
+      { name: "AWS KMS (Basic)" },
+    ],
+  },
+
+  {
+    category: "DevOps",
+    icon: GitBranch,
+    items: [
+      { name: "AWS CloudFormation" },
+      { name: "Terraform" },
+      { name: "Docker" },
+      { name: "Amazon ECR" },
+      { name: "Git" },
+      { name: "GitHub" },
+      { name: "CI/CD Pipelines" },
+    ],
+  },
+
+  {
+    category: "Integration",
+    icon: Workflow,
+    items: [
+      { name: "Amazon SNS" },
+      { name: "Amazon API Gateway" },
+    ],
+  },
+
+  {
+    category: "Operating Systems",
+    icon: Monitor,
+    items: [
+      { name: "Linux (Ubuntu)" },
+      { name: "Amazon Linux 2023" },
+      { name: "Windows Server (Basic)" },
+    ],
+  },
+
+  {
+    category: "Programming Languages",
+    icon: Code2,
+    items: [
+      { name: "Python" },
+      { name: "HTML5" },
+      { name: "CSS3" },
+      { name: "JavaScript" },
+    ],
+  },
+
+  {
+    category: "Other Tools",
+    icon: Wrench,
+    items: [
+      { name: "Power BI" },
+      { name: "Microsoft Excel" },
+      { name: "VS Code" },
+      { name: "Postman" },
+    ],
+  },
+];
 export const experience = [{
   id: 1,
-  role: 'Intern Backend Developer',
-  company: 'JSpiders',
-  period: 'June 2025 - July 2025',
-  description: 'Building backend applications using Spring Boot, integrating databases with MySQL and Oracle SQL, and collaborating with frontend teams to deliver efficient, user-focused solutions. Trained in Java backend development with practical exposure to real-world projects.',
-  technologies: ['Java', 'Spring Boot', 'MySQL', 'Model-View-Controller (MVC)', 'RESTful APIs'],
-  achievements: ['Developed a to-do list application utilizing Spring Boot for backend functionality.', 'Collaborated closely with frontend developers to ensure seamless integration and user experience.', 'Managed database interactions using MySQL and Oracle SQL to store and retrieve user data efficiently.','Gained hands-on experience in Java development within a dynamic training environment at JSpiders.']
-}, {
-  id: 2,
   role: 'Intern Backend Developer',
   company: 'Alpha Fly Computer Education',
   period: 'January 2025 - February 2025',
