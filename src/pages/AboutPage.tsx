@@ -76,7 +76,7 @@ export function AboutPage() {
           }, {
             icon: GraduationCap,
             title: 'Education',
-            desc: 'B.Tech student in Computer Science and Business (2022-2026) at Er. Perumal Manimekalai College of Engineering, Anna University.'
+            desc: 'B.Tech graduate in Computer Science and Business (2022-2026) at Er. Perumal Manimekalai College of Engineering, Anna University.'
           }].map((item, i) => <motion.div key={i} initial={{
             opacity: 0,
             y: 20
