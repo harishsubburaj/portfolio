@@ -72,8 +72,7 @@ export const skills = [
     icon: Shield,
     items: [
       { name: "IAM" },
-      { name: "IAM Roles" },
-      { name: "IAM Policies" },
+      { name: "IAM Roles & Policies" },
       { name: "AWS Config" },
       { name: "AWS CloudTrail" },
       { name: "Amazon CloudWatch" },
