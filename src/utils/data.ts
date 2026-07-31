@@ -145,32 +145,41 @@ export const experience = [{
   technologies: ['Django', 'REST Framework', 'Python', 'MySQL', 'HTML/CSS'],
   achievements: ['Developed a dynamic wallpaper application using Python and Django, focusing on enhanced user experience and robust functionality.', 'Integrated MySQL database connectivity to ensure efficient data storage, management, and fast retrieval.', 'Actively engaged in continuous learning of emerging technologies to improve development practices, application performance, and scalability.']
 },];
-export const projects = [{
+export const projects = [ {
   id: 1,
+  title: 'Highly Available Web Application using AWS ALB & Auto Scaling',
+  description: 'This project demonstrates the deployment of a Highly Available Web Application on AWS using Application Load Balancer (ALB) and Auto Scaling Group (ASG). The entire infrastructure is provisioned using AWS CloudFormation (YAML), enabling Infrastructure as Code (IaC) for automated and repeatable deployments.',
+  image: '/autoscaling.png',
+  tags: ['Amazon VPC', 'Internet Gateway', 'Route Table', 'Two Public Subnets', 'Security Group', 'Amazon EC2', 'Application Load Balancer', 'Auto Scaling Group', 'CloudFormation'],
+  category: 'AWS Cloud',
+  githubUrl: 'https://github.com/harishsubburaj/Highly-Available-Web-Application-using-AWS-ALB-Auto-Scaling',
+  featured: true
+}, {
+  id: 2,
+  title: 'AWS Secure VPC Infrastructure using CloudFormation',
+  description: 'This project demonstrates how to build a Secure Virtual Private Cloud (VPC) on AWS using AWS CloudFormation (Infrastructure as Code).',
+  image: '/SecureVPC.png',
+  tags: ['Amazon VPC', 'Public Subnet', 'Private Subnet', 'Database Subnet', 'Internet Gateway', 'NAT Gateway', 'Route Tables', 'Security Groups', 'NACL', 'Elastic IP', 'CloudFormation'],
+  category: 'AWS Cloud',
+  githubUrl: 'https://github.com/harishsubburaj/AWS-Secure-VPC-Infrastructure-CloudFormation',
+  featured: true
+}, {
+  id: 3,
+  title: 'Agricultural Commodity Prices Forecasting using ARIMA & SARIMA',
+  description: 'Agricultural commodity prices are influenced by seasonality, demand, and market dynamics. Forecasting these prices helps farmers, traders, and policymakers make informed decisions. This project integrates ARIMA and SARIMA forecasting models into a Django web application for interactive analysis.',
+  image: '/Agricultural.png',
+  tags: ['Python', 'Django', 'Pandas', 'NumPy', 'Matplotlib', 'Statsmodels', 'Seaborn', 'ARIMA', 'SARIMA', 'SQLite', 'Git & GitHub'],
+  category: 'Web Development',
+  githubUrl: 'https://github.com/harishsubburaj/agricultural-commodity-prices-forecasting-using-ARIMA-SARIMA',
+  featured: true
+}, {
+  id: 4,
   title: 'Gallarity - Wallpaper Application',
   description: 'Gallarity is a Django-based web application designed to create, manage, and display image galleries in a clean and structured way. The project follows Django’s MVT architecture and is suitable for learning, academic projects, and small production use cases.',
   image: '/Gallarity.png',
   tags: ['Python', 'Django', 'HTML5', 'CSS3', 'JavaScript', 'SQLite', 'Git & GitHub'],
   category: 'Web Development',
   githubUrl: 'https://github.com/harishsubburaj/Gallarity',
-  featured: true
-}, {
-  id: 2,
-  title: 'Agricultural Commodity Prices Forecasting using ARIMA & SARIMA',
-  description: 'Agricultural commodity prices are influenced by seasonality, demand, and market dynamics. Forecasting these prices helps farmers, traders, and policymakers make informed decisions. This project integrates ARIMA and SARIMA forecasting models into a Django web application for interactive analysis.',
-  image: '/Agricultural.png',
-  tags: ['Python', 'Django', 'Pandas', 'NumPy', 'Matplotlib', 'Statsmodels', 'Seaborn', 'ARIMA', 'SARIMA', 'SQLite', 'Git & GitHub'],
-  category: 'Data Analytics',
-  githubUrl: 'https://github.com/harishsubburaj/agricultural-commodity-prices-forecasting-using-ARIMA-SARIMA',
-  featured: true
-}, {
-  id: 3,
-  title: 'E-Commerce Frontend',
-  description: 'E-commerce frontend development involves creating responsive and user-friendly interfaces for online shopping platforms. This project focuses on building a modern, interactive frontend using React and Tailwind CSS, integrating with backend services for product listings, cart functionality, and user authentication.',
-  image: '/Tech-Store.png',
-  tags: ['React', 'Tailwind CSS', 'JavaScript', 'Git & GitHub'],
-  category: 'Web Development',
-  githubUrl: 'https://github.com/harishsubburaj/Tech-Store',
   featured: true
 }, ];
 
@@ -211,76 +220,41 @@ export const certifications = [{
   link:'https://media.licdn.com/dms/image/v2/D5622AQHptTJHvCimRg/feedshare-shrink_800/B56Zj.jPeCHMAg-/0/1756617366309?e=1770854400&v=beta&t=78gU4Sf-A02fLfe57edabyFa9btkH3htwdXUPAni5tU'
 }, {
   id: 6,
-  title: 'Certificate for Internship - Java Full Stack Development',
-  issuer: 'JSpiders, Bangalore',
-  date: 'Jul 2025',
-  image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAxeT43Wz2KGh7U-tjLiGRnxvnb9Znyuhvg&s',
-  link:'https://media.licdn.com/dms/image/v2/D5622AQE8vYaxY8QhbQ/feedshare-shrink_1280/B56Zd4QFprGoAo-/0/1750069181086?e=1770854400&v=beta&t=JizcngxAxB5vig4HZkpvUv-WdfHuZNhb2CeyhTk1SLE'
-}, {
-  id: 7,
   title: 'Certificate for Internship - Django Development',
   issuer: 'Alpha Fly, Theni',
   date: 'Jun 2025',
   image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOpvJFiOraYmS1NuPgwETYsTU9iUqDT9Q2Dg&s',
   link:'https://media.licdn.com/dms/image/v2/D5622AQGcIS2NCLrXYA/feedshare-shrink_2048_1536/B56ZUPiXghGsAs-/0/1739722424872?e=1770854400&v=beta&t=xW3sToIjca4EjF9JcQPYISh_zVCmh-afe5FmeNaqegc'
 }, {
-  id: 8,
-  title: 'ChatGPT For Everyone',
-  issuer: 'GUVI',
-  date: 'Jun 2025',
-  image:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC8nVV4IYdqKt0wYOCYsd1oJKQjGy8lSI1uw&s',
-  link:'https://media.licdn.com/dms/image/v2/D5622AQE7Oc12xz2zlQ/feedshare-shrink_800/B56ZeDu1mIHEAo-/0/1750261808188?e=1770854400&v=beta&t=z3Nr3UE6l6POYyoRsPQ6fXP-j54nMweoR9yIhhFaCkM'
-}, {
-  id: 9,
+  id: 7,
   title: 'Certificate of publication - Machine Learning for Climate Data Analysis',
   issuer: 'DOI Foundation',
   date: 'Nov 2024',
   image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKs--YZHF9Qk_i404zAEV2bCCfaYhf0gG0zg&s', 
   link: 'https://doi.org/10.59544/oqxm6494/icrcct24p122'
 },{
-  id: 10,
+  id: 8,
   title:'Certificate of Appreciation in Infographics at PRADYUT PARVA 1 2K24',
   issuer:'Sri Sairam College of Engineering, Bangalore',
   date:'Oct_2024',
   image:'https://media.licdn.com/dms/image/v2/D5622AQF1X-IhE3Xo8w/feedshare-shrink_1280/feedshare-shrink_1280/0/1731036287319?e=1770854400&v=beta&t=DnNRQAGQodRKReAxZypcnl7UYgDFgIAawGZv0Cq5-io',
   link:'https://media.licdn.com/dms/image/v2/D5622AQHrkN7MltQ__A/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1731036259629?e=1770854400&v=beta&t=K6i4MClQmsZhv2vjW_x4b-ZpYm0fZtxRMtEgAzZLM0g'
 },{
-  id: 11,
-  title:'Time Management',
-  issuer:'Infosys Springboard',
-  date:'Mar 2024',
-  image: 'https://www.infosys.com/content/dam/infosys-web/en/global-resource/18/springboard-logo.png',
-  link: 'https://media.licdn.com/dms/image/v2/D5622AQGjAgVjo2oCzQ/feedshare-shrink_1280/feedshare-shrink_1280/0/1712637702184?e=1770854400&v=beta&t=XF3j2ogiTPzTWsjYGPTSe0o4-dIcwUDXVHq-8Jx9h5A'
-},{
-  id: 12,
-  title:'Basic of Python',
-  issuer:'Infosys Springboard',
-  date:'Dec 2023',
-  image: 'https://www.infosys.com/content/dam/infosys-web/en/global-resource/18/springboard-logo.png',
-  link: 'https://media.licdn.com/dms/image/v2/D5622AQHu_6jS9oMAzg/feedshare-shrink_1280/feedshare-shrink_1280/0/1712637703438?e=1770854400&v=beta&t=VUE2Hb1KYlGpJbrWHhH1iNYRXIdf6MQapi5TC7h6OZ0'
-}, {
-  id: 13,
+  id: 9,
   title: 'The Fundamentals of Digital marketing',
   issuer: 'Google Digital Unlocked',
   date: 'May 2023',
   image: 'https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/62f8fea3e0ecf6001d50ec33.jpg',
   link: 'https://media.licdn.com/dms/image/v2/D562DAQFksQ9N0daRAA/profile-treasury-image-shrink_800_800/B56Zqw0L_LJ8AY-/0/1763903064253?e=1770120000&v=beta&t=Ic3KtlsYJroGHDgmnzd7zozfgMJHF0ZTvkNxfqEBpOo'
-}, {
-  id: 14,
-  title:'Leadership for Planning and Decision Making with Adolescents',
-  issuer: 'UNICEF AGORA',
-  date: 'Jun 2023',
-  image: 'https://agora.unicef.org/pluginfile.php/1707302/course/overviewfiles/Cover%20image_UNICEF_provider.png',
-  link:'https://media.licdn.com/dms/image/v2/D5622AQHxDBK3oZEtfg/feedshare-shrink_2048_1536/feedshare-shrink_2048_1536/0/1687143115347?e=1770854400&v=beta&t=C_F4cNSpsFbn_9aKza_p13U7w46MybpIiW3KuumTv1A'
-}, {
-  id: 15,
+},{
+  id: 10,
   title: 'Value added Course on Industrial Based Android Application Development with IOT',
   issuer: 'National Small Industries Corp (NSIC)',
   date: 'Feb 2023',
   image: 'https://5.imimg.com/data5/SELLER/Default/2022/10/RV/MY/FP/1365426/nsic-registration-service.png',
   link: 'https://media.licdn.com/dms/image/v2/D562DAQENdN2oFHQFOQ/profile-treasury-image-shrink_8192_8192/B56Zp5W9lVJ8Ag-/0/1762972666303?e=1770120000&v=beta&t=blNKdZGDLWDPfESEHQmG1lOeblogU4-NliVvtk967t4'
 }, {
-  id: 16,
+  id: 11,
   title: 'Certificate in C++ Programming under School University Industry Tie Up Scheme (SUITUS)',
   issuer: 'Bharathidasan University',
   date: 'Feb 2019',
